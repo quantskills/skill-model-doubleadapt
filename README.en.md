@@ -59,3 +59,5 @@ This project is inspired by **DoubleAdapt: A Meta-learning Approach to Increment
 - [arXiv:2306.09862](https://arxiv.org/abs/2306.09862)
 
 This repository is an independent, unofficial community implementation and does not include the authors' official code.
+
+[abgyjaguo](https://github.com/abgyjaguo) maintains the QuantSkills release. See [SKILL.md](SKILL.md) for the original maintainer and model details.
